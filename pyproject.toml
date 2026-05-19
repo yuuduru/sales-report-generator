@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sales-report-generator"
+version = "0.1.0"
+description = "Generate monthly sales PDF reports from CSV / Excel."
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "matplotlib-fontja>=1.0",
+]
+
+[project.scripts]
+sales-report = "sales_report.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

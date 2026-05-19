@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: sales-report-generator
+Version: 0.1.0
+Summary: Generate monthly sales PDF reports from CSV / Excel.
+Requires-Python: >=3.10
+Requires-Dist: pandas>=2.0
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: matplotlib-fontja>=1.0
